@@ -21,7 +21,7 @@ def is_valid(ticket, contract):
         return False
 
     return True
-    raise NotImplementedError
+    
 
 def validate_tickets(tickets, contract):
     valid_ids = []
@@ -45,4 +45,3 @@ def validate_tickets(tickets, contract):
     return (sorted(valid_ids), sorted(quarantined_ids))
 
     
-    raise NotImplementedError
