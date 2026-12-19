@@ -1,8 +1,4 @@
-day13/solution.py
-====================
-
 import math
-
 
 def cosine_similarity(a, b):
     # Calculate the dot product
