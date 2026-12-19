@@ -1,5 +1,3 @@
-day11/solution.py
-=====================
 def should_promote(candidate, prod, metric, min_delta) -> bool:
     """Check whether the candidate meets the required improvement."""
     if metric not in candidate or metric not in prod:
