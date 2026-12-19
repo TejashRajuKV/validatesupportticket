@@ -1,5 +1,3 @@
-day12/solution.py
-=====================
 import json
 
 
